@@ -1,0 +1,22 @@
+# Dependencias
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Sesión de WhatsApp
+sessions/
+
+# Archivos temporales
+.DS_Store
+*.tmp
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Entorno
+.env
+.env.local
